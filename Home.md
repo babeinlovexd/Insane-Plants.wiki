@@ -7,3 +7,4 @@ Um dein System erfolgreich aufzubauen und einzurichten, folge am besten diesen S
 
 1. **[How to Install](Installation)** - Alles zur Vorbereitung von Hardware und Software.
 2. **[Konfiguration & Funktionsweise](Konfiguration)** - Erklärung der Schwellenwerte, Intervalle und der Kalibrierung im Dashboard.
+3. **[Pflanzen-Guide (Best Practices)](Pflanzen-Guide)** - Empfohlene Richtwerte (Menge, Schwelle, Intervall) für die Top 10 Zimmerpflanzen.
